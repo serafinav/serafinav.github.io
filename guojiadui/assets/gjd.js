@@ -36,6 +36,30 @@
   }
   if (flt) flt.addEventListener('change', applyF);
   if (q46) q46.addEventListener('input', applyF);
+  /* ---------- CSV download: server file data/etf46.csv when it is there, else built from the table in the page ---------- */
+  $$('a[data-csv]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var href = a.getAttribute('href');
+      function local() {
+        var t = document.getElementById(a.getAttribute('data-csv')); if (!t) return;
+        var hd = $$('thead th', t).map(function (th) { return th.textContent.replace(/[↕\s]+$/, '').trim(); });
+        hd.splice(1, 0, '代码', '跟踪指数');
+        var rows = $$('tbody tr', t).concat(t.id === 'ov' && $('#ov2') ? $$('#ov2 tbody tr') : []);
+        var q = function (v) { v = String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+        var out = [hd.map(q).join(',')];
+        rows.forEach(function (r) {
+          var c0 = r.cells[0], nm = (c0.querySelector('a') || c0).textContent.trim(), sm = c0.querySelector('small'), ci = sm ? sm.textContent.split('·') : ['', ''];
+          var v = [nm, (ci[0] || '').trim(), (ci[1] || '').trim()];
+          for (var k = 1; k < r.cells.length; k++) v.push(r.cells[k].textContent.replace(/[,+%]/g, '').trim());
+          out.push(v.map(q).join(','));
+        });
+        var b = new Blob(['\ufeff' + out.join('\n')], { type: 'text/csv;charset=utf-8' }), u = URL.createObjectURL(b), x = document.createElement('a');
+        x.href = u; x.download = 'guojiadui-etf46.csv'; document.body.appendChild(x); x.click(); setTimeout(function () { URL.revokeObjectURL(u); x.remove(); }, 500);
+      }
+      fetch(href, { method: 'HEAD', cache: 'no-cache' }).then(function (r) { if (r.ok && /csv/.test(r.headers.get('content-type') || '')) location.href = href; else local(); }).catch(local);
+    });
+  });
   function badge(p) {
     if (p === 'None' || p === null || p === '') return '<span class="muted">—</span>';
     p = +p; return '<span class="pb' + (p >= 95 ? ' hi' : (p <= 5 ? ' lo' : '')) + '">' + Math.round(p) + '%</span>';
