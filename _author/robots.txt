@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://serafinavarenna.github.io/sitemap.xml
