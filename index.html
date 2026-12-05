@@ -60,19 +60,19 @@ footer p{margin:0 0 6px}.jb-gn{display:flex;align-items:center;height:32px;margi
 <li class="card" data-ch="guojiadui">
 <h2>国家队持仓跟踪</h2>
 <p>中央汇金等“国家队”宽基ETF份额每日变化、估算净买入与累计持仓，数据取自沪深交易所公开披露。</p>
-<div class="meta">最近更新 <time datetime="2026-12-03">2026-12-03</time></div>
+<div class="meta">最近更新 <time datetime="2026-12-04">2026-12-04</time></div>
 <a class="btn" href="/guojiadui/">进入国家队持仓跟踪 →</a>
 </li>
 <li class="card" data-ch="meigu">
 <h2>美股估值</h2>
 <p>标普500、纳指100、道指、罗素2000 的市盈率、席勒CAPE、巴菲特指标等估值与历史分位，每日更新。</p>
-<div class="meta">最近更新 <time datetime="2026-12-03">2026-12-03</time></div>
+<div class="meta">最近更新 <time datetime="2026-12-04">2026-12-04</time></div>
 <a class="btn" href="/meigu/">进入美股估值 →</a>
 </li>
 <li class="card" data-ch="chigua">
 <h2>吃瓜热榜</h2>
 <p>百度、抖音、头条、B站热搜四榜合一，每小时自动更新。</p>
-<div class="meta">最近更新 <time datetime="2026-12-04">2026-12-04</time></div>
+<div class="meta">最近更新 <time datetime="2026-12-05">2026-12-05</time></div>
 <a class="btn" href="/chigua/">进入吃瓜热榜 →</a>
 </li>
 <li class="card" data-ch="yangmao">
@@ -84,10 +84,17 @@ footer p{margin:0 0 6px}.jb-gn{display:flex;align-items:center;height:32px;margi
 <li class="card" data-ch="serafina">
 <h2>Serafina Varenna 小说<span class="tag">英文</span></h2>
 <p lang="en">English · Dark mafia &amp; Bratva romantic suspense. 9 books on Kindle — free reader list &amp; bonus scenes.</p>
-<div class="meta">最近更新 <time datetime="2026-12-04">2026-12-04</time></div>
+<div class="meta">最近更新 <time datetime="2026-12-05">2026-12-05</time></div>
 <a class="btn" href="/serafina/">Enter · 进入小说站 →</a>
 </li>
 </ul>
+<section class="card sub" id="subscribe" style="margin-top:16px;text-align:center">
+<h2 style="justify-content:center">📬 国家队持仓 + 美股估值日报</h2>
+<p>每个交易日早上 7:30（北京时间）发到邮箱：6 只宽基 ETF 国家队份额变化，纳斯达克 100 与标普 500 估值分位。免费，可随时退订。</p>
+<script async data-uid="91477c8853" src="https://500w.kit.com/91477c8853/index.js"></script>
+<noscript><a class="btn" href="https://500w.kit.com/91477c8853" target="_blank" rel="noopener">点此订阅</a></noscript>
+<p style="margin:8px 0 0;flex:0"><a href="/meigu/subscribe.html">订阅说明 →</a></p>
+</section>
 </main>
 <footer>
 <p>免责声明：本站内容整理自交易所、官方网站等公开信息，仅供参考，不构成任何投资建议或要约；数据可能延迟或有误，请以官方披露为准。投资有风险，决策需独立判断。</p>
@@ -96,6 +103,14 @@ footer p{margin:0 0 6px}.jb-gn{display:flex;align-items:center;height:32px;margi
 <p>© 2026 jiba.cu.ma · <a href="https://github.com/serafinav/jiba-cu-ma" rel="noopener">GitHub</a></p>
 </footer>
 </div>
+<script>(function(){if(!window.fetch)return;
+var L={guojiadui:"数据截至 {d} 收盘",meigu:"美股数据截至美东 {d} 收盘",chigua:"更新于 {d}",yangmao:"额度核实于 {d}"};
+function bj(v){var t=Date.parse(v);if(isNaN(t)||v.length<=10)return v.slice(0,10);var x=new Date(t+8*3600e3);function p(n){return(n<10?"0":"")+n}
+return x.getUTCFullYear()+"-"+p(x.getUTCMonth()+1)+"-"+p(x.getUTCDate())+" "+p(x.getUTCHours())+":"+p(x.getUTCMinutes())+"（北京时间）"}
+document.querySelectorAll(".card[data-ch]").forEach(function(c){var ch=c.getAttribute("data-ch");if(!L[ch])return;
+fetch("/"+ch+"/sitemap.xml?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){
+var m=t.match(/<lastmod>[^<]+/g);if(!m)return;var v=m.map(function(x){return x.slice(9).trim()}).sort(function(a,b){return Date.parse(a)-Date.parse(b)}).pop();
+var e=c.querySelector(".meta");if(e)e.textContent=L[ch].replace("{d}",bj(v))}).catch(function(){})})})();</script>
 <script>(function(){try{var q=location.search,k="jb_notrack",s;try{s=window.localStorage}catch(e){}if(/[?&]notrack=1(&|$)/.test(q)){try{s&&s.setItem(k,"1")}catch(e){}document.cookie=k+"=1;path=/;max-age=315360000;SameSite=Lax"}else if(/[?&]notrack=0(&|$)/.test(q)){try{s&&s.removeItem(k)}catch(e){}document.cookie=k+"=;path=/;max-age=0;SameSite=Lax"}if((s&&s.getItem(k)==="1")||/(^|; )jb_notrack=1/.test(document.cookie))return;navigator.sendBeacon&&navigator.sendBeacon("hit.php",new URLSearchParams({p:location.pathname,r:document.referrer||""}))}catch(e){}})()</script>
 </body>
 </html>
