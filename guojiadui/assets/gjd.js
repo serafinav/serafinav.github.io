@@ -82,6 +82,7 @@
   /* ---------- chart ---------- */
   function fmt(v, d) { if (v === null || v === undefined || isNaN(v)) return '—'; var a = Math.abs(v); d = d === undefined ? (a >= 100 ? 0 : (a >= 10 ? 1 : 2)) : d; return v.toLocaleString('zh-CN', { maximumFractionDigits: d, minimumFractionDigits: d }); }
   function ext(a) { var lo = Infinity, hi = -Infinity; a.forEach(function (v) { if (v !== null && v !== undefined && !isNaN(v)) { if (v < lo) lo = v; if (v > hi) hi = v; } }); if (lo === Infinity) return [0, 1]; if (lo === hi) { lo -= 1; hi += 1; } return [lo, hi]; }
+  /* 2026-12-09 wm4: no watermark code here any more — /assets/jb-top.js draws the one site watermark (fixed size, behind the canvas) */
   // spec: {dates, bars:{data,label}, line:{data,label,color}, line2:{data,label,dashed}}
   function draw(el, spec) {
     var cv = $('canvas', el), tip = $('.tip', el), dpr = window.devicePixelRatio || 1;
