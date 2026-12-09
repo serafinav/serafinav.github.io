@@ -2,14 +2,14 @@
 (function(){
   if (document.getElementById('jbt-top')) return;
   var NAV = [
-    ['https://jiba.cu.ma/', '<svg class="jbt-ic" viewBox="20 20 120 120" width="18" height="18" aria-hidden="true"><rect x="20" y="20" width="120" height="120" rx="26" fill="#3d444d"/><rect x="44" y="92" width="14" height="26" rx="2" fill="#8b949e"/><rect x="66" y="74" width="14" height="44" rx="2" fill="#8b949e"/><rect x="88" y="58" width="14" height="60" rx="2" fill="#e5534b"/><path d="M44 70 74 52 94 60 118 38" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>gjdrb.com</b>', /^\/(index\.html)?$/],
-    ['https://jiba.cu.ma/guojiadui/', '国家队持仓', /^\/guojiadui\/(?!stock\/)/],
-    ['https://jiba.cu.ma/guojiadui/stock/', '股票持仓', /^\/guojiadui\/stock\//],
-    ['https://jiba.cu.ma/tool/guzhi/', '投资工具', /^\/(tool\/)?(guzhi|fed|wendu|dingtou|huice|tongyou|huigu|yijia)\/|^\/tool\/?$/],
-    ['https://jiba.cu.ma/meigu/', '美股估值', /^\/meigu\//],
-    ['https://jiba.cu.ma/qdii/', 'QDII额度', /^\/qdii\//],
-    ['https://jiba.cu.ma/chigua/', '吃瓜热榜', /^\/chigua\//],
-    ['https://jiba.cu.ma/yangmao/', '美股开户·薅羊毛', /^\/yangmao\//]
+    ['https://gjdrb.com/', '<svg class="jbt-ic" viewBox="0 0 64 64" width="18" height="18" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#b91c1c"/><rect x="13" y="38" width="8" height="14" rx="1.5" fill="#fff" opacity=".75"/><rect x="25" y="30" width="8" height="22" rx="1.5" fill="#fff" opacity=".85"/><rect x="37" y="22" width="8" height="30" rx="1.5" fill="#fff"/><path d="M50 9l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z" fill="#facc15"/></svg><b>国家队日报</b><span style="color:#8b949e;margin-left:6px;font-size:12px">gjdrb.com</span>', /^\/(index\.html)?$/],
+    ['https://gjdrb.com/guojiadui/', '国家队持仓', /^\/guojiadui\/(?!stock\/)/],
+    ['https://gjdrb.com/guojiadui/stock/', '股票持仓', /^\/guojiadui\/stock\//],
+    ['https://gjdrb.com/tool/guzhi/', '投资工具', /^\/(tool\/)?(guzhi|fed|wendu|dingtou|huice|tongyou|huigu|yijia)\/|^\/tool\/?$/],
+    ['https://gjdrb.com/meigu/', '美股估值', /^\/meigu\//],
+    ['https://gjdrb.com/qdii/', 'QDII额度', /^\/qdii\//],
+    ['https://gjdrb.com/chigua/', '吃瓜热榜', /^\/chigua\//],
+    ['https://gjdrb.com/yangmao/', '美股开户·薅羊毛', /^\/yangmao\//]
   ];
   var BAR_TEXT = '<span class="jbt-d"><span class="jbt-pre">📬 每个交易日早 7:30，<b>上一交易日收盘数据 + 隔夜美股估值</b>直达邮箱 · </span>标准版 ¥199/年 · 高级版 ¥999/年（2026-12-31 前；2027-01-01 起 ¥399 / ¥1999）</span><span class="jbt-m">标准版 ¥199/年 · 高级版 ¥999/年 ·</span>';
   var BAR_LINK = 'https://afdian.com/a/guojiadui';
@@ -59,7 +59,7 @@
     if (hd && !document.querySelector('link[href*="favicon.svg"]')) {
       var ol = document.querySelectorAll('link[rel~="icon"]');
       for (var k = 0; k < ol.length; k++) ol[k].parentNode.removeChild(ol[k]);
-      var lk = document.createElement('link'); lk.rel = 'icon'; lk.type = 'image/svg+xml'; lk.href = 'https://jiba.cu.ma/favicon.svg'; hd.appendChild(lk);
+      var lk = document.createElement('link'); lk.rel = 'icon'; lk.type = 'image/svg+xml'; lk.href = 'https://gjdrb.com/favicon.svg'; hd.appendChild(lk);
     }
   } catch (e) {}
 
@@ -74,7 +74,7 @@
   // 国家队首页：加载「份额走势」图组件
   try {
     if (/^\/guojiadui\/(index\.html)?$/.test(location.pathname)) {
-      var sc = document.createElement('script'); sc.src = 'https://jiba.cu.ma/guojiadui/assets/share-trend.js?v=20261206h'; sc.defer = true; document.head.appendChild(sc);
+      var sc = document.createElement('script'); sc.src = 'https://gjdrb.com/guojiadui/assets/share-trend.js?v=20261206h'; sc.defer = true; document.head.appendChild(sc);
     }
   } catch (e) {}
 
