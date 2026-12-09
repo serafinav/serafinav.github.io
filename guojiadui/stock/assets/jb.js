@@ -1,4 +1,4 @@
-/* 国家队日报 jiba.cu.ma · 国家队股票持仓 v2 前端（无第三方库、无外部 CDN） */
+/* 国家队日报 gjdrb.com · 国家队股票持仓 v2 前端（无第三方库、无外部 CDN） */
 (function (W) {
   'use strict';
   var D = W.document;
@@ -356,7 +356,7 @@
 
   // ---------- CSV 导出：只导出当前页表格（含来源水印行） ----------
   SB.csv = function (tbl, fname) {
-    var rows = [['来源：国家队日报 jiba.cu.ma ' + location.href.split('#')[0]], ['导出时间：' + new Date().toLocaleString('zh-CN') + '；数据整理自上市公司定期报告“前十名流通股东”（东方财富数据中心汇总）；引用请注明“国家队日报 jiba.cu.ma”；禁止批量转载与再分发']];
+    var rows = [['来源：国家队日报 gjdrb.com ' + location.href.split('#')[0]], ['导出时间：' + new Date().toLocaleString('zh-CN') + '；数据整理自上市公司定期报告“前十名流通股东”（东方财富数据中心汇总）；引用请注明“国家队日报 gjdrb.com”；禁止批量转载与再分发']];
     var head = SB.$$('thead th', tbl).map(function (th) { return th.textContent.replace(/\s*↕$/, ''); });
     rows.push(head);
     SB.$$('tbody tr', tbl).forEach(function (tr) { if (tr.hidden || tr.style.display === 'none') return; rows.push(SB.$$('td,th', tr).map(function (td) { return td.textContent.trim(); })); });

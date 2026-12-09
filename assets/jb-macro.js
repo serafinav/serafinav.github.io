@@ -1,4 +1,4 @@
-/* jiba.cu.ma 宏观小工具公共库：行情在访客浏览器里直接取自东方财富公开K线接口，本站不存数据。手写 SVG 图表，无第三方库。 */
+/* gjdrb.com 宏观小工具公共库：行情在访客浏览器里直接取自东方财富公开K线接口，本站不存数据。手写 SVG 图表，无第三方库。 */
 (function(W){
 var JBM = {};
 var KURL = 'https://push2his.eastmoney.com/api/qt/stock/kline/get?fields1=f1,f2,f3&fields2=f51,f53&fqt=0&end=20500101&lmt=100000';
