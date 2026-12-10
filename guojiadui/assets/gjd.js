@@ -141,7 +141,7 @@
     go(); var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(go, 120); });
     return wake;
   }
-  function get(u, cb) { fetch(u, { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(cb).catch(function () {}); }
+  function get(u, cb) { function f(x) { return fetch(x, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); } f(u).catch(function () { return f('https://jiba.cu.ma' + u); }).then(cb).catch(function () {}); }
 
   var S = null, wait = [];
   function needS(f) { if (S) return f(); wait.push(f); if (wait.length === 1) get(BASE + 'data/series.json', function (d) { S = d; wait.splice(0).forEach(function (g) { g(); }); }); }
