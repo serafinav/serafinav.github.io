@@ -1,0 +1,11 @@
+# SEO: 旧地址 301 到新栏目（seo_fix.py）
+/stock            /guojiadui/stock/    301
+/stock/           /guojiadui/stock/    301
+/yanbao           /guojiadui/yanbao/   301
+/yanbao/          /guojiadui/yanbao/   301
+/yearly           /guojiadui/yearly/   301
+/yearly/          /guojiadui/yearly/   301
+/archive          /guojiadui/archive   301
+/archive.html     /guojiadui/archive   301
+/huice            /tool/huice/         301
+/huice/           /tool/huice/         301
