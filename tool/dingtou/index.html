@@ -149,7 +149,7 @@ $('res').hidden=false;try{history.replaceState(null,'','#'+[S.c,S.f,amt,$('sd').
 }).catch(function(e){$('go').textContent='开始计算';er.textContent=e;er.hidden=false})}
 $('go').onclick=run;
 var h=location.hash.slice(1).split(',');if(/^\d{6}$/.test(h[0])){S.c=h[0];if(h[1])setF(h[1]);if(h[2])$('amt').value=h[2];if(h[3])$('sd').value=h[3];if(h[4])$('ed').value=h[4];if(h[5])$('wd').value=h[5];if(h[6])md.value=h[6];if(h[7])$('fee').value=h[7];pick(S.c,'');run()}
-try{navigator.sendBeacon&&navigator.sendBeacon('https://jiba.cu.ma/guzhi/hit.php',location.pathname)}catch(e){}
+try{void('https://jiba.cu.ma/guzhi/hit.php',location.pathname)}catch(e){}
 })();
 </script>
 <a href="https://jiba.cu.ma/guojiadui/data-all.php" data-jbh="1" rel="nofollow" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">全部历史数据下载</a></body></html>

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/guojiadui/dl/get.php", "/guojiadui/stock/d/t.php", "/guojiadui/stock/d/g.php"],
+  "exclude": []
+}
