@@ -7,8 +7,7 @@
     ['https://www.gjdrb.com/guojiadui/stock/', '股票持仓', /^\/guojiadui\/stock\//],
     ['https://www.gjdrb.com/tool/guzhi/', '投资工具', /^\/(tool\/)?(guzhi|fed|wendu|dingtou|huice|tongyou|huigu|yijia)\/|^\/tool\/?$/],
     ['https://www.gjdrb.com/meigu/', '美股估值', /^\/meigu\//],
-    ['https://www.gjdrb.com/qdii/', 'QDII额度', /^\/qdii\//],
-    ['https://www.gjdrb.com/yangmao/', '美股开户·薅羊毛', /^\/yangmao\//]
+    ['https://www.gjdrb.com/qdii/', 'QDII额度', /^\/qdii\//]
   ];
   var BAR_TEXT = '<span class="jbt-d"><span class="jbt-pre">📬 每个交易日早 7:30，<b>上一交易日收盘数据 + 隔夜美股估值</b>直达邮箱 · </span>标准版 ¥199/年 · 高级版 ¥999/年（2026-12-31 前；2027-01-01 起 ¥399 / ¥1999）</span><span class="jbt-m">标准版 ¥199/年 · 高级版 ¥999/年 ·</span>';
   var BAR_LINK = 'https://afdian.com/a/guojiadui';
