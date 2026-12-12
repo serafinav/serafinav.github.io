@@ -3,8 +3,8 @@
   if (document.getElementById('jbt-top')) return;
   var NAV = [
     ['https://www.gjdrb.com/', '<svg class="jbt-ic" viewBox="0 0 64 64" width="18" height="18" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#b91c1c"/><rect x="13" y="38" width="8" height="14" rx="1.5" fill="#fff" opacity=".75"/><rect x="25" y="30" width="8" height="22" rx="1.5" fill="#fff" opacity=".85"/><rect x="37" y="22" width="8" height="30" rx="1.5" fill="#fff"/><path d="M50 9l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z" fill="#facc15"/></svg><b>国家队日报</b><span style="color:#8b949e;margin-left:6px;font-size:12px">gjdrb.com</span>', /^\/(index\.html)?$/],
-    ['https://www.gjdrb.com/guojiadui/', '国家队持仓', /^\/guojiadui\/(?!stock\/)/],
-    ['https://www.gjdrb.com/guojiadui/stock/', '股票持仓', /^\/guojiadui\/stock\//],
+    ['https://www.gjdrb.com/guojiadui/', '国家队ETF持仓', /^\/guojiadui\/(?!stock\/)/],
+    ['https://www.gjdrb.com/guojiadui/stock/', '国家队股票持仓', /^\/guojiadui\/stock\//],
     ['https://www.gjdrb.com/tool/guzhi/', '投资工具', /^\/(tool\/)?(guzhi|fed|wendu|dingtou|huice|tongyou|huigu|yijia)\/|^\/tool\/?$/],
     ['https://www.gjdrb.com/meigu/', '美股估值', /^\/meigu\//],
     ['https://www.gjdrb.com/qdii/', 'QDII额度', /^\/qdii\//]
