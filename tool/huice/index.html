@@ -169,7 +169,6 @@ $('res').hidden=false;try{history.replaceState(null,'','#'+[P.map(function(f){re
 }).catch(function(e){$('go').textContent='开始回测';er.textContent=e;er.hidden=false})}
 $('go').onclick=run;
 var h=location.hash.slice(1).split(',');if(h[0]&&/^\d{6}:/.test(h[0])){h[0].split('_').forEach(function(x){var p=x.split(':');if(/^\d{6}$/.test(p[0]))P.push({c:p[0],n:'',w:+p[1]||0})});if(h[1])$('rb').value=h[1];if(h[2])$('amt').value=h[2];if(h[3])$('sd').value=h[3];if(h[4])$('ed').value=h[4];if(h[5]!=null)$('bm').value=h[5];draw();run()}else{P=[{c:'510300',n:'沪深300ETF华泰柏瑞',w:50},{c:'513100',n:'纳指ETF',w:30},{c:'511260',n:'十年国债ETF',w:20}];draw()}
-try{void('https://jiba.cu.ma/guzhi/hit.php',location.pathname)}catch(e){}
 })();
 </script>
 </body></html>
