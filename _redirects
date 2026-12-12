@@ -9,3 +9,8 @@
 /archive.html     /guojiadui/archive   301
 /huice            /tool/huice/         301
 /huice/           /tool/huice/         301
+# 2026-12-12 Fiona 19:47（seo_fix8 --layout）
+/etf /guojiadui/etf 301
+/etf/ /guojiadui/etf 301
+/chigua / 301
+/chigua/ / 301
