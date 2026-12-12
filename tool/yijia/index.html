@@ -234,7 +234,6 @@ function tick(force){
 document.addEventListener('visibilitychange', function(){ if (!document.hidden) tick(); });
 if (restore()) { render(); setStat(null, '先显示上次缓存，正在更新'); }
 load().then(function(){ setInterval(tick, 5000); });
-try { navigator.sendBeacon && void('https://jiba.cu.ma/guzhi/hit.php', location.pathname); } catch (e) {}
 })();
 </script>
 </body></html>

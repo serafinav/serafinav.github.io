@@ -108,7 +108,6 @@ JBM.tabs('tf', 'f', function(v){ fx = v; go(); });
 JBM.tabs('tp', 'p', function(v){ per = +v; draw(); });
 var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(draw, 200); });
 go();
-try { navigator.sendBeacon && void('https://jiba.cu.ma/guzhi/hit.php', location.pathname); } catch (e) {}
 })();
 </script>
 </body></html>
