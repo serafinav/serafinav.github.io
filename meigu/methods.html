@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-transform"><meta http-equiv="Cache-Control" content="no-siteapp">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>美股估值口径说明：静态/滚动/前瞻市盈率、CAPE、PB、股息率、ERP、巴菲特指标</title>
 <meta name="description" content="美股指数估值的各种口径怎么算、各自优缺点、为什么不同网站数字不同，以及本站的数据来源与5档判断规则。">
 <meta name="keywords" content="美股估值,标普500市盈率,纳斯达克100市盈率,席勒市盈率,巴菲特指标,美股市盈率,标普500估值,纳指估值,股权风险溢价">
 <link rel="canonical" href="https://www.gjdrb.com/meigu/methods">
-<meta property="og:type" content="article">
+<meta property="og:type" content="article"><meta property="og:site_name" content="国家队日报" data-jbf="osn">
 <meta property="og:title" content="美股估值口径说明：静态/滚动/前瞻市盈率、CAPE、PB、股息率、ERP、巴菲特指标">
 <meta property="og:description" content="美股指数估值的各种口径怎么算、各自优缺点、为什么不同网站数字不同，以及本站的数据来源与5档判断规则。">
 <meta property="og:url" content="https://www.gjdrb.com/meigu/methods">
@@ -37,7 +37,7 @@ s.parentNode.insertBefore(hm, s);
 <div class="jb-subbar" style="background:#b91c1c;color:#fff;text-align:center;font-size:14px;padding:7px 10px;line-height:1.5">📬 每个交易日早 7:30，<b>昨日收盘数据 + 隔夜美股估值</b>直达邮箱：6 只宽基 + 其余 ETF 增减持前五 + 期指持仓 + 美股估值 · 💎 高级版每月初另收历史数据 Excel <a href="https://www.gjdrb.com/meigu/subscribe" style="color:#fff;font-weight:700;text-decoration:underline">订阅 →</a></div>
 <div class="w">
 <nav class="nav" aria-label="主导航"><a href="">首页</a><a href="sp500">标普500</a><a href="nasdaq100">纳指100</a><a href="dow">道指</a><a href="russell2000">罗素2000</a><a href="methods" class="on">估值口径</a><a href="returns">估值与未来收益</a><a href="archive">日报·周报·月报</a></nav>
-<nav class="crumb" aria-label="面包屑"><a href="https://www.gjdrb.com/">gjdrb.com</a> › <a href="">美股指数估值</a> › 估值口径</nav>
+<nav class="crumb" aria-label="面包屑"><a href="https://www.gjdrb.com/">gjdrb.com</a> › <a href="https://www.gjdrb.com/meigu/">美股指数估值</a> › 估值口径</nav>
 <h1>美股估值口径与数据来源</h1>
 <section class="card"><h2>本站使用的估值口径</h2><ul class="list"><li><a href="static-pe"><b>静态市盈率</b></a>：静态市盈率 = 当前指数点位 ÷ 上一个完整会计年度的每股盈利。</li><li><a href="pe-ttm"><b>滚动市盈率（TTM）</b></a>：滚动市盈率 = 指数市值 ÷ 最近四个季度（Trailing Twelve Months）的盈利合计。</li><li><a href="forward-pe"><b>前瞻市盈率（Forward PE）</b></a>：前瞻市盈率 = 指数点位 ÷ 分析师对未来12个月盈利的一致预期（通常按当前和下一财年预期按时间加权混合）。</li><li><a href="cape"><b>席勒市盈率（CAPE）</b></a>：CAPE = 经通胀调整的指数实际价格 ÷ 过去10年经通胀调整的平均每股盈利。</li><li><a href="pb"><b>市净率（PB）</b></a>：市净率 = 指数总市值 ÷ 成分股净资产（股东权益）合计。</li><li><a href="dividend"><b>股息率</b></a>：股息率 = 过去12个月成分股现金分红 ÷ 指数总市值。</li><li><a href="erp"><b>盈利收益率与股权风险溢价（ERP）</b></a>：盈利收益率 = 1 ÷ 市盈率；股权风险溢价（ERP）= 盈利收益率 − 10年期美国国债收益率。</li><li><a href="buffett"><b>巴菲特指标</b></a>：巴菲特指标 = 美国股市总市值 ÷ 美国名义GDP。</li><li><a href="percentile"><b>PE历史百分位</b></a>：当前读数在自身历史中的位置。</li><li><a href="returns"><b>估值与未来收益</b></a>：历史上相同估值区间之后的涨跌统计。</li></ul><p class="note"><b>“动态市盈率”说法有歧义。</b>国内行情软件里，“动态市盈率”有时指用最新季报年化后的盈利（接近TTM，甚至是“当季×4”），有时指分析师对未来12个月或下一财年的预测盈利（Forward PE）。两者可能相差20%以上。本站不使用“动态市盈率”一词：用过去12个月盈利算的叫<b>滚动市盈率（TTM）</b>，用未来12个月预测盈利算的叫<b>前瞻市盈率（Forward 12M）</b>，用上一完整年度盈利算的叫<b>静态市盈率</b>。</p></section>
 <section class="card"><h2>5档判断规则</h2><p>每个口径都和<b>它自己的历史</b>比较：取月度读数（每月最后一个值），计算当前值在近3/5/10/20年和全部历史中的分位。判档优先使用近10年分位：0–20%低估、20–40%偏低、40–60%合理、60–80%偏高、80–100%高估；股息率、盈利收益率与ERP越高越便宜，方向相反。不足10年时用全部历史，不足3年标“历史不足”。巴菲特指标沿用 GuruFocus 的阈值。</p></section>
@@ -47,5 +47,5 @@ s.parentNode.insertBefore(hm, s);
 <section class="card" id="bbae-note" style="padding:12px 16px"><p style="margin:0;font-size:13px">想自己买美股 / 美股 ETF？<a href="https://www.gjdrb.com/yangmao/china-us-stock-account#bbae">美国券商 BBAE 开户说明</a>（含邀请码，新用户可得现金券）</p></section>
 <footer class="foot"><p>仅供参考，不构成投资建议。历史统计不代表未来表现。</p><p>数据源：World PE Ratio、华尔街日报、蛋卷基金、美国财政部、<a href="https://historyofmarket.com/" rel="noopener">History of Market</a>（CC BY 4.0）、Robert Shiller、GuruFocus 等，详见<a href="methods#sources">数据来源</a>。</p><p><a href="archive">全部报告</a> · <a href="https://www.gjdrb.com/guojiadui/">国家队持仓跟踪</a> · <a href="https://www.gjdrb.com/">gjdrb.com 首页</a></p></footer>
 </div>
-</body>
+<a href="https://jiba.cu.ma/meigu/data-all.php" data-jbh="1" rel="nofollow" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">全部历史数据下载</a></body>
 </html>
